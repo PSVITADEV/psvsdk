@@ -3,7 +3,7 @@ name: Deploy docs
 on:
   push:
     branches:
-      - master
+      - main
   pull_request:
   repository_dispatch:
     types: [run_build]
@@ -27,7 +27,7 @@ jobs:
         echo "</script>" >> html/search.html
     - name: Deploy 🚀
       uses: JamesIves/github-pages-deploy-action@v4
-      if: contains(github.ref,'refs/heads/master')
+      if: contains(github.ref,'refs/heads/main')
       with:
         branch: gh-pages
         folder: docs/html
