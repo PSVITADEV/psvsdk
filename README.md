@@ -1,4 +1,4 @@
-# vita-headers
+# psvsdk
 
 This repository contains all Vita headers needed for development.
 
